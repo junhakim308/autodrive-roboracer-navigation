@@ -1,0 +1,42 @@
+{
+  "centerline_collides_wall_mask": false,
+  "centerline_points_on_wall_mask": [],
+  "inner_polygon_area_px2": 110092.5,
+  "inner_wall_csv": "maps/practice_inner_wall.csv",
+  "mean_inner_clearance_m": 0.7057922191323049,
+  "mean_outer_clearance_m": 0.7673554321258769,
+  "method": "topdown_wall_edge_plus_centerline_normal_raycast",
+  "min_centerline_wall_clearance_m": 0.3623455121375836,
+  "min_inner_clearance_m": 0.3623455121375836,
+  "min_outer_clearance_m": 0.43694605875414494,
+  "optimization": {
+    "score": 95.054,
+    "success": true
+  },
+  "outer_polygon_area_px2": 492654.0,
+  "outer_wall_csv": "maps/practice_outer_wall.csv",
+  "overlay_png": "maps/practice_wall_map_overlay.png",
+  "pixel_to_world_transform": {
+    "u_max": 1407.6132600388446,
+    "u_min": 230.2281463114092,
+    "v_max": 539.8995599256216,
+    "v_min": 197.1391732315803,
+    "x_max": 0.73464,
+    "x_min": -2.8134545007760123,
+    "y_max": 5.604594089941127,
+    "y_min": -7.30297491500282
+  },
+  "sample_spacing_m": 0.05,
+  "samples": 600,
+  "source_centerline": "waypoints/practice_centerline.csv",
+  "source_image": "maps/practice_topdown.png",
+  "wall_component_min_area_px": 1000,
+  "wall_mask_threshold_gray_lt": 45,
+  "wall_surface_edge": {
+    "canny_high_threshold": 90,
+    "canny_low_threshold": 30,
+    "fallback": "dark_wall_first_hit",
+    "max_edge_distance_to_dark_wall_px": 24,
+    "search_window_before_dark_wall_px": 50
+  }
+}

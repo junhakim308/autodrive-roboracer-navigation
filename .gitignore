@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ROS 2 workspace outputs
+build/
+install/
+log/
+
+# Benchmark and local run outputs
+results/
+*.bag
+*.db3
+
+# Local/editor files
+.vscode/
+.idea/
+*~
+
+# Session notes are kept locally for handoff, not for publication.
+docs/session_notes/
